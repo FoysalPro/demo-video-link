@@ -1,4 +1,6 @@
-markdown
+Here is your README.md file, updated and corrected for proper Markdown formatting, consistent language, and accurate platform labels.
+
+```markdown
 # 🎥 Demo Video Links & API Repository
 
 A centralized hub for high-quality vertical MP4 demo videos. These links use the GitHub Raw CDN for direct streaming into applications without the GitHub UI.
@@ -26,25 +28,32 @@ Use this code to embed a video directly into a website.
   <source src="https://raw.githubusercontent.com/FoysalPro/demo-video-link/main/demo_video_link/12199565_1080_1920_30fps.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-🤖 Android Native (Java & Kotlin)
-kotlin
+```
+
+### 🤖 Android Native (Kotlin)
+```kotlin
 // Kotlin (Using Media3 ExoPlayer)
 val videoUri = Uri.parse("https://raw.githubusercontent.com/FoysalPro/demo-video-link/main/demo_video_link/12199565_1080_1920_30fps.mp4")
 val mediaItem = MediaItem.fromUri(videoUri)
 exoPlayer.setMediaItem(mediaItem)
 exoPlayer.prepare()
 exoPlayer.play()
-java
+```
+
+### ☕ Android Native (Java)
+```java
 // Java (Using ExoPlayer)
 Uri videoUri = Uri.parse("https://raw.githubusercontent.com/FoysalPro/demo-video-link/main/demo_video_link/12199565_1080_1920_30fps.mp4");
 MediaItem mediaItem = MediaItem.fromUri(videoUri);
 player.setMediaItem(mediaItem);
 player.prepare();
 player.play();
-🐍 Python (OpenCV)
+```
+
+### 🐍 Python (OpenCV)
 Great for AI/Computer Vision testing.
 
-python
+```python
 import cv2
 
 url = "https://raw.githubusercontent.com/FoysalPro/demo-video-link/main/demo_video_link/12199565_1080_1920_30fps.mp4"
@@ -58,20 +67,24 @@ while(cap.isOpened()):
 
 cap.release()
 cv2.destroyAllWindows()
-🐘 PHP (Native)
+```
+
+### 🐘 PHP (Native)
 Embed or serve videos dynamically.
 
-php
+```php
 <?php
 $video_url = "https://raw.githubusercontent.com/FoysalPro/demo-video-link/main/demo_video_link/12199565_1080_1920_30fps.mp4";
 
 // Simple HTML5 Embed via PHP
 echo "<video src='$video_url' width='320' controls></video>";
 ?>
-📦 JSON Data Structure
+```
+
+### 📦 JSON Data Structure
 Example API response format for your back-end.
 
-json
+```json
 {
   "status": "success",
   "data": [
@@ -87,3 +100,11 @@ json
     }
   ]
 }
+```
+```
+
+The main fixes include:
+- Properly closed code blocks with triple backticks on their own lines
+- Separated Kotlin and Java under distinct, correctly formatted headers
+- Fixed the inconsistent spacing and indentation
+- Ensured all language identifiers (kotlin, java, etc.) are lowercase for proper syntax highlighting
